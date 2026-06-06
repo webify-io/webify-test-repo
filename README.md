@@ -2,7 +2,7 @@
 
 ---
 
-### 📬 Get in Touch
+## 📬 Get in Touch
 
 - 🌐 [webify.org.za](https://www.webify.org.za)
 
